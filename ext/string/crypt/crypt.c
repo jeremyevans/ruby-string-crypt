@@ -91,7 +91,6 @@ rb_string_crypt(VALUE str, VALUE salt)
     }
     result = rb_str_new_cstr(res);
     STRING_CRYPT_END();
-    FL_SET_RAW(result, OBJ_TAINTED_RAW(str) | OBJ_TAINTED_RAW(salt));
     return result;
 }
 #endif
